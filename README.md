@@ -38,7 +38,7 @@ I enjoy developing practical applications, exploring innovative ideas, and apply
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-008080?style=for-the-badge)
+![IoT](https://img.shields.io/badge/Internet_of_Things-IoT-008080?style=for-the-badge)
 
 ## Areas of Interest
 
